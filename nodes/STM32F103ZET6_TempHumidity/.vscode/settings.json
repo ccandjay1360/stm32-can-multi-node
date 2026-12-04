@@ -1,0 +1,12 @@
+{
+  "C_Cpp.default.configurationProvider": "cl.eide",
+  "files.associations": {
+    "*.h": "c",
+    "*.c": "c",
+    "*.s": "arm"
+  },
+  "files.encoding": "utf8",
+  "files.autoSave": "off",
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true
+}

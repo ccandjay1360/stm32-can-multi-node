@@ -1,0 +1,100 @@
+{
+  "name": "STM32F103ZET6_HAL",
+  "chip": "STM32F103ZET6",
+  "family": "F1",
+  "layer": "HAL",
+  "target": "Debug",
+  "device": "STM32F103ZE",
+  "cpu": "Cortex-M3",
+  "fpu": "none",
+  "clock_hz": 72000000,
+  "flash_size": "0x80000",
+  "ram_size": "0x10000",
+  "pack": "Keil.STM32F1xx_DFP.2.2.0",
+  "flash_algorithm": "Flash/STM32F10x_512.FLM",
+  "svd": "SVD/STM32F103xx.svd",
+  "defines": [
+    "USE_HAL_DRIVER",
+    "STM32F103xE"
+  ],
+  "includes": [
+    "Core/Inc",
+    "Drivers/STM32F1xx_HAL_Driver/Inc/Legacy",
+    "Drivers/STM32F1xx_HAL_Driver/Inc",
+    "Drivers/CMSIS/Device/ST/STM32F1xx/Include",
+    "Drivers/CMSIS/Include",
+    "App/Inc",
+    "freertos/include"
+  ],
+  "groups": {
+    "MDK-ARM": [
+      "MDK-ARM/startup_stm32f103xe.s"
+    ],
+    "Core/Src": [
+      "Core/Src/main.c",
+      "Core/Src/gpio.c",
+      "Core/Src/can.c",
+      "Core/Src/usart.c",
+      "Core/Src/stm32f1xx_it.c",
+      "Core/Src/stm32f1xx_hal_msp.c",
+      "Core/Src/stm32f1xx_hal_timebase_tim.c",
+      "Core/Src/system_stm32f1xx.c"
+    ],
+    "Drivers/STM32F1xx_HAL_Driver/Src": [
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c",
+      "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c"
+    ],
+    "App/Src": [
+      "App/Src/app.c",
+      "App/Src/board.c",
+      "App/Src/Bsp_Can.c",
+      "App/Src/Bsp_LED.c",
+      "App/Src/Bsp_Modbus.c",
+      "App/Src/Bsp_Uart1.c"
+    ],
+    "freertos/src": [
+      "freertos/src/croutine.c",
+      "freertos/src/event_groups.c",
+      "freertos/src/heap_4.c",
+      "freertos/src/list.c",
+      "freertos/src/port.c",
+      "freertos/src/queue.c",
+      "freertos/src/stream_buffer.c",
+      "freertos/src/tasks.c",
+      "freertos/src/timers.c"
+    ]
+  },
+  "browse_dirs": [
+    "App/Inc",
+    "App/Src",
+    "Core/Inc",
+    "Core/Src",
+    "Drivers/STM32F1xx_HAL_Driver/Inc/Legacy",
+    "Drivers/STM32F1xx_HAL_Driver/Inc",
+    "Drivers/CMSIS/Device/ST/STM32F1xx/Include",
+    "Drivers/CMSIS/Include",
+    "freertos/include",
+    "freertos/src",
+    "Drivers/STM32F1xx_HAL_Driver/Src"
+  ],
+  "driver_mode": "cubemx",
+  "user_includes": [
+    "freertos/include"
+  ],
+  "user_source_dirs": [
+    "freertos/src"
+  ]
+}

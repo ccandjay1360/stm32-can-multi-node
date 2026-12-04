@@ -1,0 +1,2074 @@
+version: "4.1"
+name: STM32F407ZGT6_HAL
+type: ARM
+deviceName: STM32F407ZGTx
+packDir: null
+srcDirs:
+  - App
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: MDK-ARM
+      files:
+        - path: MDK-ARM/startup_stm32f407xx.s
+      folders: []
+    - name: Core
+      files: []
+      folders:
+        - name: Src
+          files:
+            - path: Core/Src/main.c
+            - path: Core/Src/gpio.c
+            - path: Core/Src/freertos.c
+            - path: Core/Src/can.c
+            - path: Core/Src/iwdg.c
+            - path: Core/Src/spi.c
+            - path: Core/Src/usart.c
+            - path: Core/Src/stm32f4xx_it.c
+            - path: Core/Src/stm32f4xx_hal_msp.c
+            - path: Core/Src/stm32f4xx_hal_timebase_tim.c
+            - path: Core/Src/system_stm32f4xx.c
+          folders: []
+        - name: Inc
+          files:
+            - path: Core/Inc/can.h
+            - path: Core/Inc/FreeRTOSConfig.h
+            - path: Core/Inc/gpio.h
+            - path: Core/Inc/iwdg.h
+            - path: Core/Inc/main.h
+            - path: Core/Inc/spi.h
+            - path: Core/Inc/stm32f4xx_hal_conf.h
+            - path: Core/Inc/stm32f4xx_it.h
+            - path: Core/Inc/usart.h
+          folders: []
+    - name: Drivers
+      files: []
+      folders:
+        - name: STM32F4xx_HAL_Driver
+          files: []
+          folders:
+            - name: Src
+              files:
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c
+                - path: Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c
+              folders: []
+            - name: Inc
+              files:
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_can.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_cortex.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_dma.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_exti.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_gpio.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_iwdg.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_pwr.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_rcc.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_spi.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_system.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h
+                - path: Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_utils.h
+              folders:
+                - name: Legacy
+                  files:
+                    - path: Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+                  folders: []
+        - name: CMSIS
+          files: []
+          folders:
+            - name: Device
+              files: []
+              folders:
+                - name: ST
+                  files: []
+                  folders:
+                    - name: STM32F4xx
+                      files: []
+                      folders:
+                        - name: Include
+                          files:
+                            - path: Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+                            - path: Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+                            - path: Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+                          folders: []
+            - name: Include
+              files:
+                - path: Drivers/CMSIS/Include/cachel1_armv7.h
+                - path: Drivers/CMSIS/Include/cmsis_armcc.h
+                - path: Drivers/CMSIS/Include/cmsis_armclang.h
+                - path: Drivers/CMSIS/Include/cmsis_armclang_ltm.h
+                - path: Drivers/CMSIS/Include/cmsis_compiler.h
+                - path: Drivers/CMSIS/Include/cmsis_gcc.h
+                - path: Drivers/CMSIS/Include/cmsis_iccarm.h
+                - path: Drivers/CMSIS/Include/cmsis_version.h
+                - path: Drivers/CMSIS/Include/core_armv81mml.h
+                - path: Drivers/CMSIS/Include/core_armv8mbl.h
+                - path: Drivers/CMSIS/Include/core_armv8mml.h
+                - path: Drivers/CMSIS/Include/core_cm0.h
+                - path: Drivers/CMSIS/Include/core_cm0plus.h
+                - path: Drivers/CMSIS/Include/core_cm1.h
+                - path: Drivers/CMSIS/Include/core_cm23.h
+                - path: Drivers/CMSIS/Include/core_cm3.h
+                - path: Drivers/CMSIS/Include/core_cm33.h
+                - path: Drivers/CMSIS/Include/core_cm35p.h
+                - path: Drivers/CMSIS/Include/core_cm4.h
+                - path: Drivers/CMSIS/Include/core_cm55.h
+                - path: Drivers/CMSIS/Include/core_cm7.h
+                - path: Drivers/CMSIS/Include/core_cm85.h
+                - path: Drivers/CMSIS/Include/core_sc000.h
+                - path: Drivers/CMSIS/Include/core_sc300.h
+                - path: Drivers/CMSIS/Include/core_starmc1.h
+                - path: Drivers/CMSIS/Include/mpu_armv7.h
+                - path: Drivers/CMSIS/Include/mpu_armv8.h
+                - path: Drivers/CMSIS/Include/pac_armv81.h
+                - path: Drivers/CMSIS/Include/pmu_armv8.h
+                - path: Drivers/CMSIS/Include/tz_context.h
+              folders: []
+    - name: Middlewares
+      files: []
+      folders:
+        - name: Third_Party
+          files: []
+          folders:
+            - name: FreeRTOS
+              files: []
+              folders:
+                - name: Source
+                  files:
+                    - path: Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+                    - path: Middlewares/Third_Party/FreeRTOS/Source/event_groups.c
+                    - path: Middlewares/Third_Party/FreeRTOS/Source/list.c
+                    - path: Middlewares/Third_Party/FreeRTOS/Source/queue.c
+                    - path: Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c
+                    - path: Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+                    - path: Middlewares/Third_Party/FreeRTOS/Source/timers.c
+                  folders:
+                    - name: CMSIS_RTOS_V2
+                      files:
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_mpool.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_os2.h
+                      folders: []
+                    - name: portable
+                      files: []
+                      folders:
+                        - name: MemMang
+                          files:
+                            - path: Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+                          folders: []
+                        - name: RVDS
+                          files: []
+                          folders:
+                            - name: ARM_CM4F
+                              files:
+                                - path: Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
+                                - path: Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+                              folders: []
+                    - name: include
+                      files:
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/atomic.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/message_buffer.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/mpu_prototypes.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/StackMacros.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/stream_buffer.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+                        - path: Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+                      folders: []
+            - name: LVGL
+              files:
+                - path: Middlewares/Third_Party/LVGL/lv_conf.h
+                - path: Middlewares/Third_Party/LVGL/lv_conf_template.h
+                - path: Middlewares/Third_Party/LVGL/lv_version.h
+                - path: Middlewares/Third_Party/LVGL/lvgl.h
+                - path: Middlewares/Third_Party/LVGL/lvgl_private.h
+              folders:
+                - name: src
+                  files:
+                    - path: Middlewares/Third_Party/LVGL/src/lv_init.c
+                    - path: Middlewares/Third_Party/LVGL/src/lv_api_map_v8.h
+                    - path: Middlewares/Third_Party/LVGL/src/lv_api_map_v9_0.h
+                    - path: Middlewares/Third_Party/LVGL/src/lv_api_map_v9_1.h
+                    - path: Middlewares/Third_Party/LVGL/src/lv_api_map_v9_2.h
+                    - path: Middlewares/Third_Party/LVGL/src/lv_api_map_v9_3.h
+                    - path: Middlewares/Third_Party/LVGL/src/lv_api_map_v9_4.h
+                    - path: Middlewares/Third_Party/LVGL/src/lv_conf_internal.h
+                    - path: Middlewares/Third_Party/LVGL/src/lv_conf_kconfig.h
+                    - path: Middlewares/Third_Party/LVGL/src/lv_init.h
+                    - path: Middlewares/Third_Party/LVGL/src/lvgl.h
+                    - path: Middlewares/Third_Party/LVGL/src/lvgl_private.h
+                  folders:
+                    - name: core
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_group.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_class.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_draw.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_event.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_id_builtin.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_pos.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_property.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_scroll.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_style.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_style_gen.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_tree.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_observer.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_refr.c
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_global.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_group.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_group_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_class.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_class_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_draw.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_draw_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_event.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_event_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_pos.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_property.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_scroll.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_scroll_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_style.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_style_gen.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_style_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_obj_tree.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_observer.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_observer_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_refr.h
+                        - path: Middlewares/Third_Party/LVGL/src/core/lv_refr_private.h
+                      folders: []
+                    - name: debugging
+                      files: []
+                      folders:
+                        - name: monkey
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/monkey/lv_monkey.c
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/monkey/lv_monkey.h
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/monkey/lv_monkey_private.h
+                          folders: []
+                        - name: sysmon
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/sysmon/lv_sysmon.c
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/sysmon/lv_sysmon.h
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/sysmon/lv_sysmon_private.h
+                          folders: []
+                        - name: test
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_display.c
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_fs.c
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_helpers.c
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_indev.c
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_indev_gesture.c
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_screenshot_compare.c
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test.h
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_display.h
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_fs.h
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_helpers.h
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_indev.h
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_indev_gesture.h
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/test/lv_test_screenshot_compare.h
+                          folders: []
+                        - name: vg_lite_tvg
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/vg_lite_tvg/vg_lite_matrix.c
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/vg_lite_tvg/vg_lite.h
+                            - path: Middlewares/Third_Party/LVGL/src/debugging/vg_lite_tvg/vg_lite_tvg.cpp
+                          folders: []
+                    - name: display
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/display/lv_display.c
+                        - path: Middlewares/Third_Party/LVGL/src/display/lv_display.h
+                        - path: Middlewares/Third_Party/LVGL/src/display/lv_display_private.h
+                      folders: []
+                    - name: draw
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_3d.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_arc.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_blur.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_buf.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_image.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_label.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_line.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_mask.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_rect.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_triangle.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_vector.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_image_decoder.c
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_3d.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_arc.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_blur.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_buf.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_buf_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_image.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_image_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_label.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_label_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_line.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_mask.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_rect.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_rect_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_triangle.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_triangle_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_vector.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_draw_vector_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_image_decoder.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_image_decoder_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/draw/lv_image_dsc.h
+                      folders:
+                        - name: convert
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/draw/convert/lv_draw_buf_convert.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/convert/lv_draw_buf_convert.h
+                          folders:
+                            - name: helium
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/draw/convert/helium/lv_draw_buf_convert_helium.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/convert/helium/lv_draw_buf_convert_helium.h
+                              folders: []
+                            - name: neon
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/draw/convert/neon/lv_draw_buf_convert_neon.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/convert/neon/lv_draw_buf_convert_neon.h
+                              folders: []
+                        - name: dma2d
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/draw/dma2d/lv_draw_dma2d.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/dma2d/lv_draw_dma2d_fill.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/dma2d/lv_draw_dma2d_img.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/dma2d/lv_draw_dma2d.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/dma2d/lv_draw_dma2d_private.h
+                          folders: []
+                        - name: espressif
+                          files: []
+                          folders:
+                            - name: ppa
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/draw/espressif/ppa/lv_draw_ppa.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/espressif/ppa/lv_draw_ppa_buf.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/espressif/ppa/lv_draw_ppa_fill.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/espressif/ppa/lv_draw_ppa_img.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/espressif/ppa/lv_draw_ppa.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/espressif/ppa/lv_draw_ppa_private.h
+                              folders: []
+                        - name: eve
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve_arc.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve_fill.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve_image.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve_letter.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve_line.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve_ram_g.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve_triangle.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_eve.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve_ram_g.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_draw_eve_target.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/eve/lv_eve.h
+                          folders: []
+                        - name: nanovg
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_3d.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_arc.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_border.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_box_shadow.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_fill.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_grad.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_image.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_label.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_layer.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_line.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_mask_rect.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_triangle.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_vector.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_nanovg_fbo_cache.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_nanovg_image_cache.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_nanovg_utils.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_draw_nanovg_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_nanovg_fbo_cache.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_nanovg_image_cache.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_nanovg_math.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nanovg/lv_nanovg_utils.h
+                          folders: []
+                        - name: nema_gfx
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_arc.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_border.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_fill.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_img.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_label.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_layer.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_line.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_stm32_hal.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_triangle.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_utils.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_vector.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_nema_gfx_path.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_draw_nema_gfx_utils.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/nema_gfx/lv_nema_gfx_path.h
+                          folders: []
+                        - name: nxp
+                          files: []
+                          folders:
+                            - name: g2d
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/g2d/lv_draw_buf_g2d.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/g2d/lv_draw_g2d.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/g2d/lv_draw_g2d_fill.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/g2d/lv_draw_g2d_img.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/g2d/lv_g2d_buf_map.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/g2d/lv_g2d_utils.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/g2d/lv_draw_g2d.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/g2d/lv_g2d_buf_map.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/g2d/lv_g2d_utils.h
+                              folders: []
+                            - name: pxp
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_draw_buf_pxp.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_draw_pxp.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_draw_pxp_fill.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_draw_pxp_img.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_draw_pxp_layer.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_pxp_cfg.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_pxp_osa.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_pxp_utils.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_draw_pxp.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_pxp_cfg.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_pxp_osa.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/nxp/pxp/lv_pxp_utils.h
+                              folders: []
+                        - name: opengles
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/draw/opengles/lv_draw_opengles.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/opengles/lv_draw_opengles.h
+                          folders: []
+                        - name: renesas
+                          files: []
+                          folders:
+                            - name: dave2d
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d_arc.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d_border.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d_fill.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d_image.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d_label.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d_line.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d_mask_rectangle.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d_triangle.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d_utils.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/renesas/dave2d/lv_draw_dave2d_utils.h
+                              folders: []
+                        - name: sdl
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sdl/lv_draw_sdl.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sdl/lv_draw_sdl.h
+                          folders: []
+                        - name: snapshot
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/draw/snapshot/lv_snapshot.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/snapshot/lv_snapshot.h
+                          folders: []
+                        - name: sw
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_arc.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_blur.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_border.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_box_shadow.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_fill.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_grad.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_img.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_letter.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_line.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_mask.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_mask_rect.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_transform.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_triangle.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_utils.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_vector.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_grad.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_mask.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_mask_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/sw/lv_draw_sw_utils.h
+                          folders:
+                            - name: blend
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_a8.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_al88.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_argb8888.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_argb8888_premultiplied.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_i1.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_l8.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_rgb565.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_rgb565_swapped.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_rgb888.c
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_private.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_a8.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_al88.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_argb8888.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_argb8888_premultiplied.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_i1.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_l8.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_rgb565.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_rgb565_swapped.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/lv_draw_sw_blend_to_rgb888.h
+                              folders:
+                                - name: arm2d
+                                  files:
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/arm2d/lv_blend_arm2d.h
+                                  folders: []
+                                - name: helium
+                                  files:
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/helium/lv_blend_helium.h
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/helium/lv_blend_helium.S
+                                  folders: []
+                                - name: neon
+                                  files:
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/neon/lv_blend_neon.h
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/neon/lv_draw_sw_blend_neon_to_rgb565.c
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/neon/lv_draw_sw_blend_neon_to_rgb565.h
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/neon/lv_draw_sw_blend_neon_to_rgb888.c
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/neon/lv_draw_sw_blend_neon_to_rgb888.h
+                                  folders: []
+                                - name: riscv_v
+                                  files:
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/riscv_v/lv_blend_riscv_v.h
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/riscv_v/lv_blend_riscv_v_private.h
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/riscv_v/lv_blend_riscv_vector_emulation.h
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/riscv_v/lv_draw_sw_blend_riscv_v_to_rgb888.c
+                                    - path: Middlewares/Third_Party/LVGL/src/draw/sw/blend/riscv_v/lv_draw_sw_blend_riscv_v_to_rgb888.h
+                                  folders: []
+                            - name: arm2d
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/arm2d/lv_draw_sw_arm2d.h
+                                - path: Middlewares/Third_Party/LVGL/src/draw/sw/arm2d/lv_draw_sw_helium.h
+                              folders: []
+                        - name: vg_lite
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_buf_vg_lite.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_arc.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_border.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_box_shadow.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_fill.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_img.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_label.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_layer.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_line.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_mask_rect.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_triangle.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_vector.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_bitmap_font_cache.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_decoder.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_grad.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_math.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_path.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_pending.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_stroke.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_utils.c
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_draw_vg_lite_type.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_bitmap_font_cache.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_decoder.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_grad.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_math.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_path.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_pending.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_stroke.h
+                            - path: Middlewares/Third_Party/LVGL/src/draw/vg_lite/lv_vg_lite_utils.h
+                          folders: []
+                    - name: drivers
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/drivers/lv_drivers.h
+                      folders:
+                        - name: display
+                          files: []
+                          folders:
+                            - name: drm
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/drm/lv_linux_drm.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/drm/lv_linux_drm_common.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/drm/lv_linux_drm_egl.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/drm/lv_linux_drm.h
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/drm/lv_linux_drm_egl_private.h
+                              folders: []
+                            - name: fb
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/fb/lv_linux_fbdev.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/fb/lv_linux_fbdev.h
+                              folders: []
+                            - name: ft81x
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/ft81x/lv_ft81x.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/ft81x/lv_ft81x.h
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/ft81x/lv_ft81x_defines.h
+                              folders: []
+                            - name: ili9341
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/ili9341/lv_ili9341.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/ili9341/lv_ili9341.h
+                              folders: []
+                            - name: lcd
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/lcd/lv_lcd_generic_mipi.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/lcd/lv_lcd_generic_mipi.h
+                              folders: []
+                            - name: nv3007
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/nv3007/lv_nv3007.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/nv3007/lv_nv3007.h
+                              folders: []
+                            - name: nxp_elcdif
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/nxp_elcdif/lv_nxp_elcdif.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/nxp_elcdif/lv_nxp_elcdif.h
+                              folders: []
+                            - name: renesas_glcdc
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/renesas_glcdc/lv_renesas_glcdc.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/renesas_glcdc/lv_renesas_glcdc.h
+                              folders: []
+                            - name: st7735
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/st7735/lv_st7735.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/st7735/lv_st7735.h
+                              folders: []
+                            - name: st7789
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/st7789/lv_st7789.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/st7789/lv_st7789.h
+                              folders: []
+                            - name: st7796
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/st7796/lv_st7796.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/st7796/lv_st7796.h
+                              folders: []
+                            - name: st_ltdc
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/st_ltdc/lv_st_ltdc.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/st_ltdc/lv_st_ltdc.h
+                              folders: []
+                            - name: lovyan_gfx
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/lovyan_gfx/lv_lgfx_user.hpp
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/lovyan_gfx/lv_lovyan_gfx.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/lovyan_gfx/lv_lovyan_gfx.h
+                              folders: []
+                            - name: tft_espi
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/tft_espi/lv_tft_espi.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/display/tft_espi/lv_tft_espi.h
+                              folders: []
+                        - name: draw
+                          files: []
+                          folders:
+                            - name: eve
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/draw/eve/lv_draw_eve_display.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/draw/eve/lv_draw_eve_display.h
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/draw/eve/lv_draw_eve_display_defines.h
+                              folders: []
+                        - name: evdev
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/evdev/lv_evdev.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/evdev/lv_evdev.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/evdev/lv_evdev_private.h
+                          folders: []
+                        - name: libinput
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/libinput/lv_libinput.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/libinput/lv_xkb.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/libinput/lv_libinput.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/libinput/lv_libinput_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/libinput/lv_xkb.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/libinput/lv_xkb_private.h
+                          folders: []
+                        - name: nuttx
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_cache.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_entry.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_fbdev.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_image_cache.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_lcd.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_libuv.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_mouse.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_profiler.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_touchscreen.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_cache.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_entry.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_fbdev.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_image_cache.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_lcd.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_libuv.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_mouse.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_profiler.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/lv_nuttx_touchscreen.h
+                          folders:
+                            - name: mock
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/mock/nuttx_arch.h
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/mock/nuttx_cache.h
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/mock/nuttx_clock.h
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/mock/nuttx_input_mouse.h
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/mock/nuttx_input_touchscreen.h
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/mock/nuttx_lcd_dev.h
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/mock/nuttx_mm.h
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/nuttx/mock/nuttx_video_fb.h
+                              folders: []
+                        - name: opengles
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_debug.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_driver.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_egl.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_glfw.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_texture.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_debug.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_driver.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_egl.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_egl_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_glfw.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_texture.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_texture_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/lv_opengles_window.h
+                          folders:
+                            - name: assets
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/assets/lv_opengles_shader.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/assets/lv_opengles_shader.h
+                              folders: []
+                            - name: glad
+                              files: []
+                              folders:
+                                - name: src
+                                  files:
+                                    - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/src/egl.c
+                                    - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/src/gl.c
+                                    - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/src/gles2.c
+                                  folders: []
+                                - name: include
+                                  files: []
+                                  folders:
+                                    - name: EGL
+                                      files:
+                                        - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/include/EGL/eglplatform.h
+                                      folders: []
+                                    - name: glad
+                                      files:
+                                        - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/include/glad/egl.h
+                                        - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/include/glad/gl.h
+                                        - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/include/glad/gles2.h
+                                      folders: []
+                                    - name: KHR
+                                      files:
+                                        - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/include/KHR/khrplatform.h
+                                      folders: []
+                            - name: opengl_shader
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/opengl_shader/lv_opengl_shader_manager.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/opengl_shader/lv_opengl_shader_program.c
+                                - path: Middlewares/Third_Party/LVGL/src/drivers/opengles/opengl_shader/lv_opengl_shader_internal.h
+                              folders: []
+                        - name: qnx
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/qnx/lv_qnx.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/qnx/lv_qnx.h
+                          folders: []
+                        - name: sdl
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_egl.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_keyboard.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_mouse.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_mousewheel.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_sw.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_texture.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_window.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_keyboard.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_mouse.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_mousewheel.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/sdl/lv_sdl_window.h
+                          folders: []
+                        - name: uefi
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_context.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_display.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_indev_keyboard.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_indev_pointer.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_indev_touch.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_private.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_context.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_display.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_edk2.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_gnu_efi.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_indev.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/uefi/lv_uefi_std_wrapper.h
+                          folders: []
+                        - name: wayland
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wayland.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_egl_backend.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_g2d_backend.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_keyboard.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_pointer.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_seat.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_shm_backend.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_touch.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_window.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_xdg_shell.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wayland.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wayland_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_backend_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_keyboard.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_pointer.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_pointer_axis.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_touch.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/wayland/lv_wl_window.h
+                          folders: []
+                        - name: windows
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/windows/lv_windows_context.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/windows/lv_windows_display.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/windows/lv_windows_input.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/windows/lv_windows_context.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/windows/lv_windows_display.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/windows/lv_windows_input.h
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/windows/lv_windows_input_private.h
+                          folders: []
+                        - name: x11
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/x11/lv_x11_display.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/x11/lv_x11_input.c
+                            - path: Middlewares/Third_Party/LVGL/src/drivers/x11/lv_x11.h
+                          folders: []
+                    - name: font
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_dejavu_16_persian_hebrew.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_10.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_12.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_14.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_14_aligned.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_16.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_18.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_20.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_22.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_24.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_26.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_28.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_28_compressed.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_30.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_32.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_34.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_36.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_38.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_40.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_42.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_44.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_46.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_48.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_montserrat_8.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_source_han_sans_sc_14_cjk.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_source_han_sans_sc_16_cjk.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_unscii_16.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font_unscii_8.c
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_font.h
+                        - path: Middlewares/Third_Party/LVGL/src/font/lv_symbol_def.h
+                      folders:
+                        - name: binfont_loader
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/font/binfont_loader/lv_binfont_loader.c
+                            - path: Middlewares/Third_Party/LVGL/src/font/binfont_loader/lv_binfont_loader.h
+                          folders: []
+                        - name: fmt_txt
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/font/fmt_txt/lv_font_fmt_txt.c
+                            - path: Middlewares/Third_Party/LVGL/src/font/fmt_txt/lv_font_fmt_txt.h
+                            - path: Middlewares/Third_Party/LVGL/src/font/fmt_txt/lv_font_fmt_txt_private.h
+                          folders: []
+                        - name: font_manager
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/font/font_manager/lv_font_manager.c
+                            - path: Middlewares/Third_Party/LVGL/src/font/font_manager/lv_font_manager_recycle.c
+                            - path: Middlewares/Third_Party/LVGL/src/font/font_manager/lv_font_manager.h
+                            - path: Middlewares/Third_Party/LVGL/src/font/font_manager/lv_font_manager_recycle.h
+                          folders: []
+                        - name: imgfont
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/font/imgfont/lv_imgfont.c
+                            - path: Middlewares/Third_Party/LVGL/src/font/imgfont/lv_imgfont.h
+                          folders: []
+                    - name: indev
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/indev/lv_gridnav.c
+                        - path: Middlewares/Third_Party/LVGL/src/indev/lv_indev.c
+                        - path: Middlewares/Third_Party/LVGL/src/indev/lv_indev_gesture.c
+                        - path: Middlewares/Third_Party/LVGL/src/indev/lv_indev_scroll.c
+                        - path: Middlewares/Third_Party/LVGL/src/indev/lv_gridnav.h
+                        - path: Middlewares/Third_Party/LVGL/src/indev/lv_indev.h
+                        - path: Middlewares/Third_Party/LVGL/src/indev/lv_indev_gesture.h
+                        - path: Middlewares/Third_Party/LVGL/src/indev/lv_indev_gesture_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/indev/lv_indev_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/indev/lv_indev_scroll.h
+                      folders: []
+                    - name: layouts
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/layouts/lv_layout.c
+                        - path: Middlewares/Third_Party/LVGL/src/layouts/lv_layout.h
+                        - path: Middlewares/Third_Party/LVGL/src/layouts/lv_layout_private.h
+                      folders:
+                        - name: flex
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/layouts/flex/lv_flex.c
+                            - path: Middlewares/Third_Party/LVGL/src/layouts/flex/lv_flex.h
+                          folders: []
+                        - name: grid
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/layouts/grid/lv_grid.c
+                            - path: Middlewares/Third_Party/LVGL/src/layouts/grid/lv_grid.h
+                          folders: []
+                    - name: libs
+                      files: []
+                      folders:
+                        - name: barcode
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/barcode/code128.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/barcode/lv_barcode.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/barcode/code128.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/barcode/lv_barcode.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/barcode/lv_barcode_private.h
+                          folders: []
+                        - name: bin_decoder
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/bin_decoder/lv_bin_decoder.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/bin_decoder/lv_bin_decoder.h
+                          folders: []
+                        - name: bmp
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/bmp/lv_bmp.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/bmp/lv_bmp.h
+                          folders: []
+                        - name: ffmpeg
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/ffmpeg/lv_ffmpeg.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/ffmpeg/lv_ffmpeg.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/ffmpeg/lv_ffmpeg_private.h
+                          folders: []
+                        - name: freetype
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/freetype/lv_freetype.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/freetype/lv_freetype_glyph.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/freetype/lv_freetype_image.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/freetype/lv_freetype_outline.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/freetype/lv_ftsystem.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/freetype/ftmodule.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/freetype/ftoption.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/freetype/lv_freetype.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/freetype/lv_freetype_private.h
+                          folders: []
+                        - name: frogfs
+                          files: []
+                          folders:
+                            - name: src
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/frogfs/src/decomp_raw.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/frogfs/src/frogfs.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/frogfs/src/frogfs_format.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/frogfs/src/frogfs_priv.h
+                              folders: []
+                            - name: include
+                              files: []
+                              folders:
+                                - name: frogfs
+                                  files:
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/frogfs/include/frogfs/frogfs.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/frogfs/include/frogfs/frogfs_types.h
+                                  folders: []
+                        - name: fsdrv
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_cbfs.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_fatfs.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_frogfs.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_littlefs.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_memfs.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_posix.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_stdio.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_uefi.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_win32.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_arduino_esp_littlefs.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_arduino_sd.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fsdrv.h
+                          folders: []
+                        - name: FT800-FT813
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/FT800-FT813/EVE_commands.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/FT800-FT813/EVE_supplemental.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/FT800-FT813/EVE.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/FT800-FT813/EVE_commands.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/FT800-FT813/EVE_config.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/FT800-FT813/EVE_suppplemental.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/FT800-FT813/EVE_target.h
+                          folders: []
+                        - name: gif
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/gif/gif.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/gif/AnimatedGIF.h
+                          folders: []
+                        - name: gltf
+                          files: []
+                          folders:
+                            - name: gltf_environment
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_environment/lv_gltf_ibl_sampler.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_environment/lv_gltf_environment.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_environment/lv_gltf_environment_private.h
+                              folders: []
+                            - name: gltf_view
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_view/lv_gltf.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_view/lv_gltf_view.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_view/lv_gltf_view_internal.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_view/lv_gltf_view_render.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_view/lv_gltf_view_shader.cpp
+                              folders:
+                                - name: assets
+                                  files:
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_view/assets/chromatic.c
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_view/assets/lv_gltf_view_shader.c
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_view/assets/lv_gltf_view_shader.h
+                                  folders: []
+                            - name: math
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/math/lv_3dmath.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/math/lv_3dmath.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/math/lv_gltf_math.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/math/lv_gltf_math.hpp
+                              folders: []
+                            - name: fastgltf
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/fastgltf/lv_fastgltf.hpp
+                              folders: []
+                            - name: gltf_data
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_animations.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_cache.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_injest.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_internal.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_internal.hpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_mesh.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_primitive.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_shader.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_skin.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_texture.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_model.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_model_node.cpp
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_model_node.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_uniform_locations.cpp
+                              folders: []
+                            - name: stb_image
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/gltf/stb_image/stb_image.h
+                              folders: []
+                        - name: gstreamer
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/gstreamer/lv_gstreamer.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/gstreamer/lv_gstreamer.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/gstreamer/lv_gstreamer_internal.h
+                          folders: []
+                        - name: libjpeg_turbo
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/libjpeg_turbo/lv_libjpeg_turbo.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/libjpeg_turbo/lv_libjpeg_turbo.h
+                          folders: []
+                        - name: libpng
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/libpng/lv_libpng.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/libpng/lv_libpng.h
+                          folders: []
+                        - name: libwebp
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/libwebp/lv_libwebp.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/libwebp/lv_libwebp.h
+                          folders: []
+                        - name: lodepng
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/lodepng/lodepng.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/lodepng/lv_lodepng.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/lodepng/lodepng.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/lodepng/lv_lodepng.h
+                          folders: []
+                        - name: lz4
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/lz4/lz4.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/lz4/lz4.h
+                          folders: []
+                        - name: nanovg
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/nanovg/nanovg.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/nanovg/nanovg.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/nanovg/nanovg_gl.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/nanovg/nanovg_gl_utils.h
+                          folders: []
+                        - name: qrcode
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/qrcode/lv_qrcode.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/qrcode/qrcodegen.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/qrcode/lv_qrcode.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/qrcode/lv_qrcode_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/qrcode/qrcodegen.h
+                          folders: []
+                        - name: rle
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/rle/lv_rle.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/rle/lv_rle.h
+                          folders: []
+                        - name: rlottie
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/rlottie/lv_rlottie.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/rlottie/lv_rlottie.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/rlottie/lv_rlottie_private.h
+                          folders: []
+                        - name: svg
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/svg/lv_svg.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/svg/lv_svg_decoder.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/svg/lv_svg_parser.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/svg/lv_svg_render.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/svg/lv_svg_token.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/svg/lv_svg.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/svg/lv_svg_decoder.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/svg/lv_svg_parser.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/svg/lv_svg_render.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/svg/lv_svg_token.h
+                          folders: []
+                        - name: tiny_ttf
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/tiny_ttf/lv_tiny_ttf.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/tiny_ttf/lv_tiny_ttf.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/tiny_ttf/stb_rect_pack.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/tiny_ttf/stb_truetype_htcw.h
+                          folders: []
+                        - name: tjpgd
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/tjpgd/lv_tjpgd.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/tjpgd/tjpgd.c
+                            - path: Middlewares/Third_Party/LVGL/src/libs/tjpgd/lv_tjpgd.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/tjpgd/tjpgd.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/tjpgd/tjpgdcnf.h
+                          folders: []
+                        - name: vg_lite_driver
+                          files: []
+                          folders:
+                            - name: lv_vg_lite_hal
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/lv_vg_lite_hal/lv_vg_lite_hal.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/lv_vg_lite_hal/vg_lite_os.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/lv_vg_lite_hal/vg_lite_platform.h
+                              folders: []
+                            - name: VGLite
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/vg_lite.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/vg_lite_image.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/vg_lite_matrix.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/vg_lite_path.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/vg_lite_stroke.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/vg_lite_context.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/vg_lite_options.h
+                              folders:
+                                - name: Series
+                                  files: []
+                                  folders:
+                                    - name: gc255
+                                      files: []
+                                      folders:
+                                        - name: "0x40A"
+                                          files:
+                                            - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/Series/gc255/0x40A/vg_lite_options.h
+                                          folders: []
+                                    - name: gc355
+                                      files: []
+                                      folders:
+                                        - name: 0x0_1215
+                                          files:
+                                            - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/Series/gc355/0x0_1215/vg_lite_options.h
+                                          folders: []
+                                        - name: 0x0_1216
+                                          files:
+                                            - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/Series/gc355/0x0_1216/vg_lite_options.h
+                                          folders: []
+                                    - name: gc555
+                                      files: []
+                                      folders:
+                                        - name: "0x423"
+                                          files:
+                                            - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/Series/gc555/0x423/vg_lite_options.h
+                                          folders: []
+                                        - name: 0x423_ECO
+                                          files:
+                                            - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLite/Series/gc555/0x423_ECO/vg_lite_options.h
+                                          folders: []
+                            - name: VGLiteKernel
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLiteKernel/vg_lite_kernel.c
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLiteKernel/vg_lite_debug.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLiteKernel/vg_lite_hal.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLiteKernel/vg_lite_hw.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLiteKernel/vg_lite_kernel.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLiteKernel/vg_lite_option.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/VGLiteKernel/vg_lite_type.h
+                              folders: []
+                            - name: inc
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/vg_lite_driver/inc/vg_lite.h
+                              folders: []
+                        - name: thorvg
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/config.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/thorvg.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/thorvg_capi.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/thorvg_lottie.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgAccessor.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgAnimation.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgAnimation.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgArray.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgBinaryDesc.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgCanvas.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgCanvas.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgCapi.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgCommon.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgCompressor.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgCompressor.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgFill.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgFill.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgFrameModule.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgGlCanvas.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgInitializer.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgInlist.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgIteratorAccessor.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLoader.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLoader.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLoadModule.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLock.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieAnimation.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieBuilder.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieBuilder.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieCommon.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieExpressions.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieExpressions.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieInterpolator.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieInterpolator.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieLoader.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieLoader.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieModel.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieModel.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieModifier.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieModifier.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieParser.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieParser.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieParserHandler.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieParserHandler.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieProperty.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieRenderPooler.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgMath.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgMath.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgPaint.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgPaint.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgPicture.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgPicture.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgRawLoader.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgRawLoader.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgRender.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgRender.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSaveModule.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSaver.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgScene.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgScene.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgShape.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgShape.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgStr.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgStr.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgCssStyle.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgCssStyle.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgLoader.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgLoader.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgLoaderCommon.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgPath.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgPath.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgSceneBuilder.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgSceneBuilder.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgUtil.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgUtil.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwCanvas.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwCommon.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwFill.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwImage.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwMath.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwMemPool.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwPostEffect.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwRaster.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwRasterAvx.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwRasterC.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwRasterNeon.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwRasterTexmap.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwRenderer.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwRenderer.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwRle.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwShape.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwStroke.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgTaskScheduler.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgTaskScheduler.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgText.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgText.h
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgWgCanvas.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgXmlParser.cpp
+                            - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgXmlParser.h
+                          folders:
+                            - name: rapidjson
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/allocators.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/cursorstreamwrapper.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/document.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/encodedstream.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/encodings.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/filereadstream.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/filewritestream.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/fwd.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/istreamwrapper.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/memorybuffer.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/memorystream.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/ostreamwrapper.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/pointer.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/prettywriter.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/rapidjson.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/reader.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/schema.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/stream.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/stringbuffer.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/uri.h
+                                - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/writer.h
+                              folders:
+                                - name: error
+                                  files:
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/error/en.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/error/error.h
+                                  folders: []
+                                - name: internal
+                                  files:
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/biginteger.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/clzll.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/diyfp.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/dtoa.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/ieee754.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/itoa.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/meta.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/pow10.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/regex.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/stack.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/strfunc.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/strtod.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/internal/swap.h
+                                  folders: []
+                                - name: msinttypes
+                                  files:
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/msinttypes/inttypes.h
+                                    - path: Middlewares/Third_Party/LVGL/src/libs/thorvg/rapidjson/msinttypes/stdint.h
+                                  folders: []
+                    - name: misc
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_anim.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_anim_timeline.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_area.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_array.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_async.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_bidi.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_circle_buf.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_color.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_color_op.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_event.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_fs.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_grad.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_iter.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_ll.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_log.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_lru.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_math.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_matrix.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_palette.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_pending.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_profiler_builtin.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_profiler_builtin_posix.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_rb.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_style.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_style_gen.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_templ.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_text.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_text_ap.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_timer.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_tree.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_utils.c
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_anim.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_anim_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_anim_timeline.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_anim_timeline_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_area.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_area_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_array.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_assert.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_async.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_bidi.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_bidi_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_circle_buf.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_color.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_color_op.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_color_op_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_event.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_event_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_ext_data.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_fs.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_fs_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_grad.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_iter.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_ll.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_log.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_lru.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_math.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_matrix.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_palette.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_pending.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_profiler.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_profiler_builtin.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_profiler_builtin_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_rb.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_rb_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_style.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_style_gen.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_style_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_templ.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_text.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_text_ap.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_text_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_timer.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_timer_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_tree.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_types.h
+                        - path: Middlewares/Third_Party/LVGL/src/misc/lv_utils.h
+                      folders:
+                        - name: cache
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/misc/cache/lv_cache.c
+                            - path: Middlewares/Third_Party/LVGL/src/misc/cache/lv_cache_entry.c
+                            - path: Middlewares/Third_Party/LVGL/src/misc/cache/lv_cache.h
+                            - path: Middlewares/Third_Party/LVGL/src/misc/cache/lv_cache_entry.h
+                            - path: Middlewares/Third_Party/LVGL/src/misc/cache/lv_cache_entry_private.h
+                            - path: Middlewares/Third_Party/LVGL/src/misc/cache/lv_cache_private.h
+                          folders:
+                            - name: class
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/class/lv_cache_lru_ll.c
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/class/lv_cache_lru_rb.c
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/class/lv_cache_sc_da.c
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/class/lv_cache_class.h
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/class/lv_cache_lru_ll.h
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/class/lv_cache_lru_rb.h
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/class/lv_cache_sc_da.h
+                              folders: []
+                            - name: instance
+                              files:
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/instance/lv_image_cache.c
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/instance/lv_image_header_cache.c
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/instance/lv_cache_instance.h
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/instance/lv_image_cache.h
+                                - path: Middlewares/Third_Party/LVGL/src/misc/cache/instance/lv_image_header_cache.h
+                              folders: []
+                    - name: osal
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_cmsis_rtos2.c
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_freertos.c
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_linux.c
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_mqx.c
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_os.c
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_os_none.c
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_pthread.c
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_rtthread.c
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_sdl2.c
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_windows.c
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_cmsis_rtos2.h
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_freertos.h
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_linux.h
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_mqx.h
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_os.h
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_os_none.h
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_os_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_pthread.h
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_rtthread.h
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_sdl2.h
+                        - path: Middlewares/Third_Party/LVGL/src/osal/lv_windows.h
+                      folders: []
+                    - name: others
+                      files: []
+                      folders:
+                        - name: file_explorer
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/others/file_explorer/lv_file_explorer.c
+                            - path: Middlewares/Third_Party/LVGL/src/others/file_explorer/lv_file_explorer.h
+                            - path: Middlewares/Third_Party/LVGL/src/others/file_explorer/lv_file_explorer_private.h
+                          folders: []
+                        - name: fragment
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/others/fragment/lv_fragment.c
+                            - path: Middlewares/Third_Party/LVGL/src/others/fragment/lv_fragment_manager.c
+                            - path: Middlewares/Third_Party/LVGL/src/others/fragment/lv_fragment.h
+                            - path: Middlewares/Third_Party/LVGL/src/others/fragment/lv_fragment_private.h
+                          folders: []
+                        - name: translation
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/others/translation/lv_translation.c
+                            - path: Middlewares/Third_Party/LVGL/src/others/translation/lv_translation.h
+                            - path: Middlewares/Third_Party/LVGL/src/others/translation/lv_translation_private.h
+                          folders: []
+                    - name: stdlib
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/stdlib/lv_mem.c
+                        - path: Middlewares/Third_Party/LVGL/src/stdlib/lv_mem.h
+                        - path: Middlewares/Third_Party/LVGL/src/stdlib/lv_mem_private.h
+                        - path: Middlewares/Third_Party/LVGL/src/stdlib/lv_sprintf.h
+                        - path: Middlewares/Third_Party/LVGL/src/stdlib/lv_string.h
+                      folders:
+                        - name: builtin
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/builtin/lv_mem_core_builtin.c
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/builtin/lv_sprintf_builtin.c
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/builtin/lv_string_builtin.c
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/builtin/lv_tlsf.c
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/builtin/lv_tlsf.h
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/builtin/lv_tlsf_private.h
+                          folders: []
+                        - name: clib
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/clib/lv_mem_core_clib.c
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/clib/lv_sprintf_clib.c
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/clib/lv_string_clib.c
+                          folders: []
+                        - name: micropython
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/micropython/lv_mem_core_micropython.c
+                          folders: []
+                        - name: rtthread
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/rtthread/lv_mem_core_rtthread.c
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/rtthread/lv_sprintf_rtthread.c
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/rtthread/lv_string_rtthread.c
+                          folders: []
+                        - name: uefi
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/stdlib/uefi/lv_mem_core_uefi.c
+                          folders: []
+                    - name: themes
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/themes/lv_theme.c
+                        - path: Middlewares/Third_Party/LVGL/src/themes/lv_theme.h
+                        - path: Middlewares/Third_Party/LVGL/src/themes/lv_theme_private.h
+                      folders:
+                        - name: default
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/themes/default/lv_theme_default.c
+                            - path: Middlewares/Third_Party/LVGL/src/themes/default/lv_theme_default.h
+                          folders: []
+                        - name: mono
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/themes/mono/lv_theme_mono.c
+                            - path: Middlewares/Third_Party/LVGL/src/themes/mono/lv_theme_mono.h
+                          folders: []
+                        - name: simple
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/themes/simple/lv_theme_simple.c
+                            - path: Middlewares/Third_Party/LVGL/src/themes/simple/lv_theme_simple.h
+                          folders: []
+                    - name: tick
+                      files:
+                        - path: Middlewares/Third_Party/LVGL/src/tick/lv_tick.c
+                        - path: Middlewares/Third_Party/LVGL/src/tick/lv_tick.h
+                        - path: Middlewares/Third_Party/LVGL/src/tick/lv_tick_private.h
+                      folders: []
+                    - name: widgets
+                      files: []
+                      folders:
+                        - name: 3dtexture
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/3dtexture/lv_3dtexture.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/3dtexture/lv_3dtexture.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/3dtexture/lv_3dtexture_private.h
+                          folders: []
+                        - name: animimage
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/animimage/lv_animimage.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/animimage/lv_animimage.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/animimage/lv_animimage_private.h
+                          folders: []
+                        - name: arc
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/arc/lv_arc.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/arc/lv_arc.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/arc/lv_arc_private.h
+                          folders: []
+                        - name: arclabel
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/arclabel/lv_arclabel.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/arclabel/lv_arclabel.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/arclabel/lv_arclabel_private.h
+                          folders: []
+                        - name: bar
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/bar/lv_bar.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/bar/lv_bar.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/bar/lv_bar_private.h
+                          folders: []
+                        - name: button
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/button/lv_button.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/button/lv_button.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/button/lv_button_private.h
+                          folders: []
+                        - name: buttonmatrix
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/buttonmatrix/lv_buttonmatrix.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/buttonmatrix/lv_buttonmatrix.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/buttonmatrix/lv_buttonmatrix_private.h
+                          folders: []
+                        - name: calendar
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/calendar/lv_calendar.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/calendar/lv_calendar_chinese.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/calendar/lv_calendar_header_arrow.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/calendar/lv_calendar_header_dropdown.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/calendar/lv_calendar.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/calendar/lv_calendar_chinese.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/calendar/lv_calendar_header_arrow.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/calendar/lv_calendar_header_dropdown.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/calendar/lv_calendar_private.h
+                          folders: []
+                        - name: canvas
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/canvas/lv_canvas.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/canvas/lv_canvas.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/canvas/lv_canvas_private.h
+                          folders: []
+                        - name: chart
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/chart/lv_chart.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/chart/lv_chart.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/chart/lv_chart_private.h
+                          folders: []
+                        - name: checkbox
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/checkbox/lv_checkbox.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/checkbox/lv_checkbox.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/checkbox/lv_checkbox_private.h
+                          folders: []
+                        - name: dropdown
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/dropdown/lv_dropdown.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/dropdown/lv_dropdown.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/dropdown/lv_dropdown_private.h
+                          folders: []
+                        - name: gif
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/gif/lv_gif.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/gif/lv_gif.h
+                          folders: []
+                        - name: image
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/image/lv_image.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/image/lv_image.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/image/lv_image_private.h
+                          folders: []
+                        - name: imagebutton
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/imagebutton/lv_imagebutton.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/imagebutton/lv_imagebutton.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/imagebutton/lv_imagebutton_private.h
+                          folders: []
+                        - name: ime
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/ime/lv_ime_pinyin.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/ime/lv_ime_pinyin.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/ime/lv_ime_pinyin_private.h
+                          folders: []
+                        - name: keyboard
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/keyboard/lv_keyboard.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/keyboard/lv_keyboard.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/keyboard/lv_keyboard_private.h
+                          folders: []
+                        - name: label
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/label/lv_label.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/label/lv_label.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/label/lv_label_private.h
+                          folders: []
+                        - name: led
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/led/lv_led.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/led/lv_led.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/led/lv_led_private.h
+                          folders: []
+                        - name: line
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/line/lv_line.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/line/lv_line.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/line/lv_line_private.h
+                          folders: []
+                        - name: list
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/list/lv_list.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/list/lv_list.h
+                          folders: []
+                        - name: lottie
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/lottie/lv_lottie.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/lottie/lv_lottie.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/lottie/lv_lottie_private.h
+                          folders: []
+                        - name: menu
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/menu/lv_menu.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/menu/lv_menu.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/menu/lv_menu_private.h
+                          folders: []
+                        - name: msgbox
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/msgbox/lv_msgbox.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/msgbox/lv_msgbox.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/msgbox/lv_msgbox_private.h
+                          folders: []
+                        - name: objx_templ
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/objx_templ/lv_objx_templ.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/objx_templ/lv_objx_templ.h
+                          folders: []
+                        - name: property
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_animimage_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_arc_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_bar_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_buttonmatrix_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_chart_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_checkbox_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_dropdown_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_image_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_keyboard_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_label_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_led_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_line_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_menu_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_obj_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_roller_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_scale_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_slider_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_span_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_spinbox_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_spinner_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_style_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_switch_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_table_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_tabview_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_textarea_properties.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_obj_property_names.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/property/lv_style_properties.h
+                          folders: []
+                        - name: roller
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/roller/lv_roller.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/roller/lv_roller.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/roller/lv_roller_private.h
+                          folders: []
+                        - name: scale
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/scale/lv_scale.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/scale/lv_scale.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/scale/lv_scale_private.h
+                          folders: []
+                        - name: slider
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/slider/lv_slider.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/slider/lv_slider.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/slider/lv_slider_private.h
+                          folders: []
+                        - name: span
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/span/lv_span.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/span/lv_span.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/span/lv_span_private.h
+                          folders: []
+                        - name: spinbox
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/spinbox/lv_spinbox.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/spinbox/lv_spinbox.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/spinbox/lv_spinbox_private.h
+                          folders: []
+                        - name: spinner
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/spinner/lv_spinner.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/spinner/lv_spinner.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/spinner/lv_spinner_private.h
+                          folders: []
+                        - name: switch
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/switch/lv_switch.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/switch/lv_switch.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/switch/lv_switch_private.h
+                          folders: []
+                        - name: table
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/table/lv_table.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/table/lv_table.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/table/lv_table_private.h
+                          folders: []
+                        - name: tabview
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/tabview/lv_tabview.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/tabview/lv_tabview.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/tabview/lv_tabview_private.h
+                          folders: []
+                        - name: textarea
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/textarea/lv_textarea.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/textarea/lv_textarea.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/textarea/lv_textarea_private.h
+                          folders: []
+                        - name: tileview
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/tileview/lv_tileview.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/tileview/lv_tileview.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/tileview/lv_tileview_private.h
+                          folders: []
+                        - name: win
+                          files:
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/win/lv_win.c
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/win/lv_win.h
+                            - path: Middlewares/Third_Party/LVGL/src/widgets/win/lv_win_private.h
+                          folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: 00f53afbe265b79dc74fb28ecf56d720
+targets:
+  Debug:
+    cppPreprocessAttrs:
+      defineList:
+        - USE_HAL_DRIVER
+        - STM32F407xx
+        - LV_CONF_INCLUDE_SIMPLE
+      incList:
+        - Core/Inc
+        - Drivers/STM32F4xx_HAL_Driver/Inc
+        - Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
+        - Drivers/CMSIS/Device/ST/STM32F4xx/Include
+        - Drivers/CMSIS/Include
+        - App/Inc
+        - Middlewares/Third_Party/FreeRTOS/Source/include
+        - Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2
+        - Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F
+        - Middlewares/Third_Party/LVGL
+        - Middlewares/Third_Party/LVGL/src
+      libList: []
+    excludeList:
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/debugging/vg_lite_tvg/vg_lite_tvg.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_arduino_esp_littlefs.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/fsdrv/lv_fs_arduino_sd.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/math/lv_gltf_math.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/draw/convert/helium/lv_draw_buf_convert_helium.c
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/draw/convert/neon/lv_draw_buf_convert_neon.c
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/draw/sw/blend/helium/lv_blend_helium.S
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/draw/sw/blend/neon/lv_draw_sw_blend_neon_to_rgb565.c
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/draw/sw/blend/neon/lv_draw_sw_blend_neon_to_rgb888.c
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/draw/sw/blend/riscv_v/lv_draw_sw_blend_riscv_v_to_rgb888.c
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/drivers/display/lovyan_gfx/lv_lovyan_gfx.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/drivers/display/tft_espi/lv_tft_espi.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_animations.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_cache.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_injest.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_mesh.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_primitive.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_shader.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_skin.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_data_texture.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_model_node.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_data/lv_gltf_uniform_locations.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_view/lv_gltf_view.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_view/lv_gltf_view_render.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/gltf/gltf_view/lv_gltf_view_shader.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgAccessor.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgAnimation.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgCanvas.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgCapi.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgCompressor.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgFill.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgGlCanvas.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgInitializer.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLoader.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieAnimation.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieBuilder.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieExpressions.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieInterpolator.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieLoader.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieModel.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieModifier.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieParser.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgLottieParserHandler.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgMath.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgPaint.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgPicture.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgRawLoader.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgRender.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSaver.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgScene.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgShape.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgStr.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgCssStyle.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgLoader.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgPath.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgSceneBuilder.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSvgUtil.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwCanvas.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwFill.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwImage.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwMath.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwMemPool.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwPostEffect.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwRaster.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwRenderer.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwRle.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwShape.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgSwStroke.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgTaskScheduler.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgText.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgWgCanvas.cpp
+      - <virtual_root>/Middlewares/Third_Party/LVGL/src/libs/thorvg/tvgXmlParser.cpp
+    settings: {}
+    toolchain: AC5
+    toolchainConfigMap:
+      AC5:
+        archExtensions: ""
+        cpuType: Cortex-M4
+        floatingPointHardware: single
+        options:
+          version: 4
+          afterBuildTasks: []
+          asm-compiler:
+            thumb-mode: true
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            CXX_FLAGS: ""
+            C_FLAGS: ""
+            c99-mode: true
+            one-elf-section-per-function: true
+            optimization: level-0
+          global:
+            big-endian: false
+            output-debug-info: enable
+            use-microLIB: true
+          linker:
+            $outputTaskExcludes:
+              - .s19
+            output-format: elf
+        scatterFilePath: Linker/flash.sct
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: "1"
+              mem:
+                size: "0x20000"
+                startAddr: "0x20000000"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: "1"
+              isStartup: true
+              mem:
+                size: "0x100000"
+                startAddr: "0x08000000"
+              tag: IROM
+        useCustomScatterFile: true
+    uploadConfigMap:
+      STLink:
+        address: "0x08000000"
+        bin: ""
+        elFile: None
+        optionBytes: .eide/debug.st.option.bytes.ini
+        otherCmds: ""
+        proType: SWD
+        resetMode: default
+        runAfterProgram: true
+        speed: 24000
+    uploader: STLink

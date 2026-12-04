@@ -1,0 +1,59 @@
+# dot files
+/.vscode/launch.json
+/.settings
+/.eide/log
+/.eide.usr.ctx.json
+
+# project out
+/build
+/bin
+/obj
+/out
+/tmp
+
+# eide template
+*.ept
+*.eide-template
+
+# 子工程构建产物
+/nodes/*/build
+/nodes/*/bin
+
+# 大体积发布归档（保留文档与测试报告，忽略二进制包）
+/output/releases/**/*.zip
+/output/releases/**/*.hex
+/output/releases/**/*.bin
+
+# 临时文件
+*.tmp
+
+# Local workspace files, probes, build and test output
+**/.eide.usr.ctx.json
+**/.vscode/launch.json
+**/.cubemx/backups/
+**/.cubemx/sync-status.json
+**/.cubemx/generate.mxscript
+**/.workbuddy/
+**/.archify/
+**/__pycache__/
+**/tmp/
+**/MDK-ARM/DebugConfig/
+**/MDK-ARM/RTE/
+/output/
+*.uvoptx
+*.uvguix.*
+*.lst
+*.log
+*.pyc
+*.axf
+*.elf
+*.hex
+*.bin
+
+# Credentials and local environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx

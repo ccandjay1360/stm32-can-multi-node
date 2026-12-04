@@ -1,0 +1,256 @@
+version: "4.1"
+name: STM32F103C8T6_IMU
+type: ARM
+deviceName: STM32F103C8
+packDir: null
+srcDirs:
+  - App
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: MDK-ARM
+      files:
+        - path: MDK-ARM/startup_stm32f103xb.s
+      folders: []
+    - name: Core
+      files: []
+      folders:
+        - name: Src
+          files:
+            - path: Core/Src/main.c
+            - path: Core/Src/gpio.c
+            - path: Core/Src/can.c
+            - path: Core/Src/i2c.c
+            - path: Core/Src/usart.c
+            - path: Core/Src/stm32f1xx_it.c
+            - path: Core/Src/stm32f1xx_hal_msp.c
+            - path: Core/Src/system_stm32f1xx.c
+          folders: []
+        - name: Inc
+          files:
+            - path: Core/Inc/can.h
+            - path: Core/Inc/gpio.h
+            - path: Core/Inc/i2c.h
+            - path: Core/Inc/main.h
+            - path: Core/Inc/stm32f1xx_hal_conf.h
+            - path: Core/Inc/stm32f1xx_it.h
+            - path: Core/Inc/usart.h
+          folders: []
+    - name: Drivers
+      files: []
+      folders:
+        - name: STM32F1xx_HAL_Driver
+          files: []
+          folders:
+            - name: Src
+              files:
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c
+                - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c
+              folders: []
+            - name: Inc
+              files:
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_can.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_bus.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_cortex.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_dma.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_exti.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_gpio.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_i2c.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_pwr.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_rcc.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_system.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_usart.h
+                - path: Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_utils.h
+              folders:
+                - name: Legacy
+                  files:
+                    - path: Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+                  folders: []
+        - name: CMSIS
+          files: []
+          folders:
+            - name: Device
+              files: []
+              folders:
+                - name: ST
+                  files: []
+                  folders:
+                    - name: STM32F1xx
+                      files: []
+                      folders:
+                        - name: Include
+                          files:
+                            - path: Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
+                            - path: Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+                            - path: Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
+                          folders: []
+            - name: Include
+              files:
+                - path: Drivers/CMSIS/Include/cmsis_armcc.h
+                - path: Drivers/CMSIS/Include/cmsis_armclang.h
+                - path: Drivers/CMSIS/Include/cmsis_compiler.h
+                - path: Drivers/CMSIS/Include/cmsis_gcc.h
+                - path: Drivers/CMSIS/Include/cmsis_iccarm.h
+                - path: Drivers/CMSIS/Include/cmsis_version.h
+                - path: Drivers/CMSIS/Include/core_armv8mbl.h
+                - path: Drivers/CMSIS/Include/core_armv8mml.h
+                - path: Drivers/CMSIS/Include/core_cm0.h
+                - path: Drivers/CMSIS/Include/core_cm0plus.h
+                - path: Drivers/CMSIS/Include/core_cm1.h
+                - path: Drivers/CMSIS/Include/core_cm23.h
+                - path: Drivers/CMSIS/Include/core_cm3.h
+                - path: Drivers/CMSIS/Include/core_cm33.h
+                - path: Drivers/CMSIS/Include/core_cm4.h
+                - path: Drivers/CMSIS/Include/core_cm7.h
+                - path: Drivers/CMSIS/Include/core_sc000.h
+                - path: Drivers/CMSIS/Include/core_sc300.h
+                - path: Drivers/CMSIS/Include/mpu_armv7.h
+                - path: Drivers/CMSIS/Include/mpu_armv8.h
+                - path: Drivers/CMSIS/Include/tz_context.h
+              folders: []
+    - name: freertos
+      files: []
+      folders:
+        - name: src
+          files:
+            - path: freertos/src/croutine.c
+            - path: freertos/src/event_groups.c
+            - path: freertos/src/heap_4.c
+            - path: freertos/src/list.c
+            - path: freertos/src/port.c
+            - path: freertos/src/queue.c
+            - path: freertos/src/stream_buffer.c
+            - path: freertos/src/tasks.c
+            - path: freertos/src/timers.c
+          folders: []
+        - name: include
+          files:
+            - path: freertos/include/atomic.h
+            - path: freertos/include/croutine.h
+            - path: freertos/include/deprecated_definitions.h
+            - path: freertos/include/event_groups.h
+            - path: freertos/include/FreeRTOS.h
+            - path: freertos/include/list.h
+            - path: freertos/include/message_buffer.h
+            - path: freertos/include/mpu_prototypes.h
+            - path: freertos/include/mpu_syscall_numbers.h
+            - path: freertos/include/mpu_wrappers.h
+            - path: freertos/include/newlib-freertos.h
+            - path: freertos/include/picolibc-freertos.h
+            - path: freertos/include/portable.h
+            - path: freertos/include/portmacro.h
+            - path: freertos/include/projdefs.h
+            - path: freertos/include/queue.h
+            - path: freertos/include/semphr.h
+            - path: freertos/include/stack_macros.h
+            - path: freertos/include/StackMacros.h
+            - path: freertos/include/stream_buffer.h
+            - path: freertos/include/task.h
+            - path: freertos/include/timers.h
+          folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: 704498d92347f9d5091e0d8a69529520
+targets:
+  Debug:
+    cppPreprocessAttrs:
+      defineList:
+        - USE_HAL_DRIVER
+        - STM32F103xB
+      incList:
+        - Core/Inc
+        - Drivers/STM32F1xx_HAL_Driver/Inc
+        - Drivers/STM32F1xx_HAL_Driver/Inc/Legacy
+        - Drivers/CMSIS/Device/ST/STM32F1xx/Include
+        - Drivers/CMSIS/Include
+        - App/Inc
+        - freertos/include
+      libList: []
+    excludeList: []
+    settings: {}
+    toolchain: AC5
+    toolchainConfigMap:
+      AC5:
+        archExtensions: ""
+        cpuType: Cortex-M3
+        floatingPointHardware: none
+        options:
+          version: 4
+          afterBuildTasks: []
+          asm-compiler:
+            thumb-mode: true
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            CXX_FLAGS: ""
+            C_FLAGS: ""
+            c99-mode: true
+            one-elf-section-per-function: true
+            optimization: level-0
+          global:
+            big-endian: false
+            output-debug-info: enable
+            use-microLIB: true
+          linker:
+            $outputTaskExcludes:
+              - .s19
+            output-format: elf
+        scatterFilePath: Linker/flash.sct
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: "1"
+              mem:
+                size: "0x5000"
+                startAddr: "0x20000000"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: "1"
+              isStartup: true
+              mem:
+                size: "0x10000"
+                startAddr: "0x08000000"
+              tag: IROM
+        useCustomScatterFile: true
+    uploadConfigMap:
+      STLink:
+        address: "0x08000000"
+        bin: ""
+        elFile: None
+        optionBytes: .eide/debug.st.option.bytes.ini
+        otherCmds: ""
+        proType: SWD
+        resetMode: default
+        runAfterProgram: true
+        speed: 24000
+    uploader: STLink

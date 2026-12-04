@@ -1,0 +1,129 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "EIDE: Build",
+      "type": "shell",
+      "command": "${command:eide.project.build}",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Keil: Build",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}/scripts/keil.ps1",
+        "-ProjectDir",
+        "${workspaceFolder}",
+        "-Mode",
+        "Build"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Keil: Rebuild",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}/scripts/keil.ps1",
+        "-ProjectDir",
+        "${workspaceFolder}",
+        "-Mode",
+        "Rebuild"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Keil: Open",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}/scripts/keil.ps1",
+        "-ProjectDir",
+        "${workspaceFolder}",
+        "-Mode",
+        "Open"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Config: Sync current project",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "${workspaceFolder}/scripts/sync_projects.py"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "CubeMX: Open configuration",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}/scripts/cubemx.ps1",
+        "-ProjectDir",
+        "${workspaceFolder}",
+        "-Mode",
+        "Open"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "CubeMX: Generate + Sync",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}/scripts/cubemx.ps1",
+        "-ProjectDir",
+        "${workspaceFolder}",
+        "-Mode",
+        "Generate"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "CubeMX: Sync current project",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "${workspaceFolder}/scripts/cubemx_sync.py",
+        "--project",
+        "${workspaceFolder}"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

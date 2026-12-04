@@ -1,0 +1,7 @@
+/build/
+__pycache__/
+/.cubemx/*.log
+/.cubemx/generate.mxscript
+/.cubemx/sync-status.json
+/.cubemx/debug-settings.uvoptx
+/.eide.usr.ctx.json
